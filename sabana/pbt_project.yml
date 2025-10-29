@@ -1,0 +1,98 @@
+name: sabana
+description: ''
+version: 0.0.1
+author: mloprete@f1rst.uy
+language: sql
+buildSystem: ''
+buildSystemDetails: null
+pipelines: {}
+datasets: {}
+templates: {}
+jobs: {}
+gemContainer:
+  languageVersion: ''
+  gemLibsVersion: ''
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2025-10-29 16:04:28'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels: {}
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros:
+  .prophecy/metadata/sqlmacros/last_value:
+    name: last_value
+    macroType: expression
+    description: null
+    author: mloprete@f1rst.uy
+    files:
+    - macros/last_value.sql
+    - .prophecy/ide/macros/last_value.json
+    createdAt: '2025-10-29 16:05:27'
+  .prophecy/metadata/sqlmacros/prophecy_tmp_source:
+    name: prophecy_tmp_source
+    macroType: expression
+    description: null
+    author: mloprete@f1rst.uy
+    files:
+    - macros/prophecy_tmp_source.sql
+    createdAt: '2025-10-29 16:05:27'
+  .prophecy/metadata/sqlmacros/create_data:
+    name: create_data
+    macroType: query
+    description: null
+    author: mloprete@f1rst.uy
+    files:
+    - macros/create_data.sql
+    - .prophecy/ide/macros/create_data.json
+    createdAt: '2025-10-29 16:05:27'
+  .prophecy/metadata/sqlmacros/first_value:
+    name: first_value
+    macroType: expression
+    description: null
+    author: mloprete@f1rst.uy
+    files:
+    - macros/first_value.sql
+    - .prophecy/ide/macros/first_value.json
+    createdAt: '2025-10-29 16:05:27'
+  .prophecy/metadata/sqlmacros/explode_column:
+    name: explode_column
+    macroType: query
+    description: null
+    author: mloprete@f1rst.uy
+    files:
+    - macros/explode_column.sql
+    - .prophecy/ide/macros/explode_column.json
+    createdAt: '2025-10-29 16:05:27'
+sqlSeeds: {}
+sqlSources: {}
+sqlUnreferencedSources: {}
+sqlPipeline:
+  name: sqlPipeline
+  description: null
+  author: mloprete@f1rst.uy
+  createdAt: '2025-10-29 16:04:28'
+dependencies: []
+projectDependencies: {}
+flags:
+  shouldAddDefaultDependenciesIfAbsent: false
+pipelineConfigurations: {}
+projectConfigurations: {}
+sqlOrchestratorPipelines:
+  .prophecy/metadata/sqlorchestratorpipeline/C0040008_Riesgos_SCACS_Sabana:
+    name: C0040008_Riesgos_SCACS_Sabana
+    schema: null
+    description: null
+    author: mloprete@f1rst.uy
+    files:
+    - .prophecy/ide/pipelines/C0040008_Riesgos_SCACS_Sabana.json
+    - pipelines/C0040008_Riesgos_SCACS_Sabana.py
+    createdAt: '2025-10-29 16:05:27'
+sqlBusinessApps: {}
